@@ -1,0 +1,17 @@
+# Course Finder 2.0 Python Dependencies
+#
+# The Python Information Retrieval engine (`ir_engine/`) runs on Python 3.11+
+# standard library modules only (`sqlite3`, `urllib`, `math`, `re`, `pickle`,
+# `json`, `http.server`, `html.parser`) with ZERO mandatory third-party pip
+# packages. Dense Sentence Transformer embeddings (`Xenova/all-MiniLM-L6-v2`)
+# and Tesseract OCR (`tesseract.js`) execute inside the Node.js Express gateway
+# (`server.ts`, see `package.json`) and persist 384-d embeddings in SQLite
+# (`data/courses.db`).
+#
+# Optional packages for standalone pure-Python deployments without Node.js:
+# fastapi>=0.115.0
+# uvicorn>=0.32.0
+# beautifulsoup4>=4.12.0
+# sentence-transformers>=3.0.0
+# pytesseract>=0.3.13
+# pillow>=10.0.0

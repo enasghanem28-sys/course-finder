@@ -1,0 +1,273 @@
+[
+  {
+    "id": "1798146063012-xdzwf",
+    "query": "CS229 - Machine Learning",
+    "model": "vsm",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 30,
+    "topScore": 46.9006,
+    "searchType": "text",
+    "timestamp": "2026-12-24T21:01:03.012Z"
+  },
+  {
+    "id": "1798146028528-txw90",
+    "query": "Machine Learning",
+    "model": "vsm",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 30,
+    "topScore": 46.9006,
+    "searchType": "text",
+    "timestamp": "2026-12-24T21:00:28.528Z"
+  },
+  {
+    "id": "1795970606710-ybhz4",
+    "query": "I Want to Data Science",
+    "model": "hybrid",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 74,
+    "topScore": 0.03126,
+    "searchType": "text",
+    "timestamp": "2026-11-29T16:43:26.710Z"
+  },
+  {
+    "id": "1795969680481-cwusv",
+    "query": "artificial intelligence",
+    "model": "hybrid",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 93,
+    "topScore": 0.03227,
+    "searchType": "text",
+    "timestamp": "2026-11-29T16:28:00.481Z"
+  },
+  {
+    "id": "1795969533728-x61u1",
+    "query": "الذكاء الاصطناعي",
+    "model": "hybrid",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 5,
+    "topScore": 0.03154,
+    "searchType": "text",
+    "timestamp": "2026-11-29T16:25:33.728Z"
+  },
+  {
+    "id": "1795969533650-s8zhy",
+    "query": "\"machine learning\"",
+    "model": "bm25",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 21,
+    "topScore": 6.5198,
+    "searchType": "text",
+    "timestamp": "2026-11-29T16:25:33.650Z"
+  },
+  {
+    "id": "1795969533542-ezx80",
+    "query": "machine learning",
+    "model": "hybrid",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 84,
+    "topScore": 0.03279,
+    "searchType": "text",
+    "timestamp": "2026-11-29T16:25:33.542Z"
+  },
+  {
+    "id": "1795969426740-92ou1",
+    "query": "Machine Learning Algorithms deep",
+    "model": "semantic",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 55,
+    "topScore": 0.4955,
+    "searchType": "text",
+    "timestamp": "2026-11-29T16:23:46.740Z"
+  },
+  {
+    "id": "1795969413648-nrlaa",
+    "query": "Machine Learning Algorithms",
+    "model": "semantic",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 72,
+    "topScore": 0.5293,
+    "searchType": "text",
+    "timestamp": "2026-11-29T16:23:33.648Z"
+  },
+  {
+    "id": "1795969354150-1mlrj",
+    "query": "Machine Learning Algorithms",
+    "model": "hybrid",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 75,
+    "topScore": 0.03279,
+    "searchType": "text",
+    "timestamp": "2026-11-29T16:22:34.151Z"
+  },
+  {
+    "id": "1795969341137-9w0z2",
+    "query": "machine leard",
+    "correctedQuery": "machine lead",
+    "model": "hybrid",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 66,
+    "topScore": 0.0315,
+    "searchType": "text",
+    "timestamp": "2026-11-29T16:22:21.137Z"
+  },
+  {
+    "id": "1795935907524-7huxs",
+    "query": "Support Vector Machines",
+    "model": "hybrid",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 99,
+    "topScore": 0.03279,
+    "searchType": "text",
+    "timestamp": "2026-11-29T07:05:07.524Z"
+  },
+  {
+    "id": "1795934479375-4d6gk",
+    "query": "machine learning",
+    "model": "hybrid",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 139,
+    "topScore": 0.03202,
+    "searchType": "text",
+    "timestamp": "2026-11-29T06:41:19.375Z"
+  },
+  {
+    "id": "1795934385438-abug8",
+    "query": "how to learn machine learning",
+    "model": "semantic",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 116,
+    "topScore": 0.585,
+    "searchType": "text",
+    "timestamp": "2026-11-29T06:39:45.438Z"
+  },
+  {
+    "id": "1795934370989-lco0l",
+    "query": "how to learn machine learning",
+    "model": "hybrid",
+    "filters": {
+      "category": "All",
+      "difficulty": "All",
+      "provider": "All",
+      "price": "All",
+      "language": "All",
+      "source_type": "All",
+      "max_weeks": ""
+    },
+    "totalMatches": 116,
+    "topScore": 0.03202,
+    "searchType": "text",
+    "timestamp": "2026-11-29T06:39:30.989Z"
+  }
+]

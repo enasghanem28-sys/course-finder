@@ -1,0 +1,191 @@
+{
+  "description": "Verified relevance judgments across 15 real Computer Science & Arabic benchmark search queries",
+  "queries": [
+    {
+      "query_id": "Q01",
+      "query": "machine learning neural networks",
+      "description": "Core machine learning and deep neural network courses",
+      "relevant_ids": [
+        "CRAWL-SEE-27CD5087",
+        "CRAWL-HARV-B9F4745C",
+        "CRAWL-UDACITY-849182FF",
+        "CRAWL-HARV-2838C57D",
+        "CRAWL-HARV-E96624B2",
+        "CRAWL-EDX-E5B30B71",
+        "CRAWL-HARV-EF3BDC9B"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "query": "python programming data science",
+      "description": "Python programming and data science foundations",
+      "relevant_ids": [
+        "CRAWL-UDACITY-45FAD652",
+        "CRAWL-EDX-649CC2B6",
+        "CRAWL-EDX-C65780EC",
+        "CRAWL-EDX-9EE9E2C5",
+        "CRAWL-COURSERA-F91A4DDA",
+        "CRAWL-EDX-1FAFB592",
+        "CRAWL-MIT-9D363943"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "query": "generative ai agentic ai llm",
+      "description": "Generative AI, agentic AI workflows, and large language models",
+      "relevant_ids": [
+        "CRAWL-UDACITY-33050C1E",
+        "CRAWL-UDACITY-84D9B0DF",
+        "CRAWL-EDX-F1C330D4",
+        "CRAWL-EDX-A4F8453F",
+        "CRAWL-UDACITY-74A75948",
+        "CRAWL-UDACITY-382DAC98",
+        "CRAWL-HARV-F2FFD2D1"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "query": "cybersecurity ethical hacking threat hunting",
+      "description": "Applied cybersecurity, ethical hacking, and network defense",
+      "relevant_ids": [
+        "CRAWL-COURSERA-ED7A26CD",
+        "CRAWL-COURSERA-D7DC369A",
+        "CRAWL-COURSERA-8D4D65C5",
+        "CRAWL-COURSERA-AB3FB248",
+        "CRAWL-COURSERA-2E8FC15A",
+        "CRAWL-HARV-10336002",
+        "CRAWL-HARV-86821D03"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "query": "kubernetes cloud orchestration networking",
+      "description": "Kubernetes container orchestration and cloud infrastructure",
+      "relevant_ids": [
+        "CRAWL-COURSERA-AA3A4A0F",
+        "CRAWL-COURSERA-2EDD68DC",
+        "CRAWL-COURSERA-2E8FC15A",
+        "CRAWL-UDACITY-C71D6195"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "query": "algorithms programming abstractions computer science",
+      "description": "Algorithms, data abstractions, and core CS foundations",
+      "relevant_ids": [
+        "CRAWL-MIT-43F28795",
+        "CRAWL-SEE-25FC29A4",
+        "CRAWL-MIT-4714989A",
+        "CRAWL-SEE-075398C2",
+        "CRAWL-SEE-9294945A",
+        "CRAWL-MIT-C7AEFDCB"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "query": "javascript react web programming",
+      "description": "Frontend web programming with JavaScript and React",
+      "relevant_ids": [
+        "CRAWL-UDACITY-B3DE207A",
+        "CRAWL-COURSERA-E78813A1",
+        "CRAWL-HARV-71F79F7C",
+        "CRAWL-UDACITY-EF369492"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "query": "signals systems circuits electronics",
+      "description": "Signals, systems, Fourier analysis, and electronic circuits",
+      "relevant_ids": [
+        "CRAWL-MIT-36A87FA9",
+        "CRAWL-MIT-689CC1A9",
+        "CRAWL-MIT-D2D4A93B",
+        "CRAWL-MIT-EBF0B352",
+        "CRAWL-MIT-17472F33",
+        "CRAWL-SEE-A12C76AB"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "query": "data analytics business tableau aws",
+      "description": "Data analytics, visualization with Tableau, and AWS data pipelines",
+      "relevant_ids": [
+        "CRAWL-UDACITY-D08AE7B7",
+        "CRAWL-UDACITY-A74EF977",
+        "CRAWL-UDACITY-C71D6195",
+        "CRAWL-UDACITY-2BC72405"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "query": "computer systems architecture software engineering",
+      "description": "Computer systems engineering, architecture, and software construction",
+      "relevant_ids": [
+        "CRAWL-MIT-C10F74F9",
+        "CRAWL-MIT-B735176E",
+        "CRAWL-MIT-78F23D9A",
+        "CRAWL-UDACITY-EADFB0BC",
+        "CRAWL-EDX-C8B2F04B"
+      ]
+    },
+    {
+      "query_id": "Q11",
+      "query": "artificial intelligence robotics python",
+      "description": "Artificial intelligence principles, search, and robotics",
+      "relevant_ids": [
+        "CRAWL-SEE-1FBE2DC3",
+        "CRAWL-HARV-70014DCB",
+        "CRAWL-EDX-F44F7D36",
+        "CRAWL-UDACITY-98B1F0C3",
+        "CRAWL-EDX-3C6CE838"
+      ]
+    },
+    {
+      "query_id": "Q12",
+      "query": "5g mobile wireless communication networks",
+      "description": "5G/6G mobile wireless communication networks and protocols",
+      "relevant_ids": [
+        "CRAWL-COURSERA-01522430",
+        "CRAWL-COURSERA-83AE91E8",
+        "CRAWL-COURSERA-401D8E0A",
+        "CRAWL-COURSERA-94AC1230",
+        "CRAWL-MIT-EA4DA24D"
+      ]
+    },
+    {
+      "query_id": "Q13",
+      "query": "الذكاء الاصطناعي والبيانات الضخمة",
+      "description": "Multilingual Arabic artificial intelligence and big data courses",
+      "relevant_ids": [
+        "CRAWL-COURSERA-212F7D89",
+        "CRAWL-COURSERA-278C447A",
+        "CRAWL-COURSERA-59D12A58",
+        "CRAWL-COURSERA-609E43F4"
+      ]
+    },
+    {
+      "query_id": "Q14",
+      "query": "cs50 harvard introduction computer science",
+      "description": "Harvard CS50 computer science and programming curriculum",
+      "relevant_ids": [
+        "CRAWL-HARV-4D8BD9FD",
+        "CRAWL-EDX-7AC12B87",
+        "CRAWL-HARV-9DDD8CD2",
+        "CRAWL-EDX-635C80A0",
+        "CRAWL-HARV-10336002",
+        "CRAWL-HARV-5EDD7B9A"
+      ]
+    },
+    {
+      "query_id": "Q15",
+      "query": "convex optimization linear dynamical systems",
+      "description": "Convex optimization and linear dynamical systems",
+      "relevant_ids": [
+        "CRAWL-SEE-3C35654F",
+        "CRAWL-SEE-360E9564",
+        "CRAWL-SEE-6D179918",
+        "CRAWL-SEE-A12C76AB"
+      ]
+    }
+  ]
+}

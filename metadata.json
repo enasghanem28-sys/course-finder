@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Course Finder",
+  "description": "Computer Science Course Search Engine powered by a Python Information Retrieval engine with Inverted Indexing, TF-IDF, Vector Space Model, Cosine Similarity, and IR Evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

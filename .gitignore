@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+data/*.db-shm
+data/*.db-wal
+data/*.db-journal
+data/inverted_index.pkl
+data/inverted_index.pkl.tmp
+data/search_history.json.tmp
